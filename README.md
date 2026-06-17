@@ -1,8 +1,26 @@
-# React + Vite
+# Books IMCB
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Descrição do Projeto
 
-Currently, two official plugins are available:
+Books IMCB é uma plataforma digital de leitura e escrita desenvolvida para reunir, em um único ambiente, recursos para descobrir livros, organizar uma biblioteca pessoal e escrever histórias autorais.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Objetivo
+
+Criar uma plataforma moderna, intuitiva e minimalista que integre leitura, organização e escrita em um único ambiente.
+
+## Público-Alvo
+
+- Leitores
+- Estudantes
+- Escritores iniciantes
+
+## Funcionalidades
+
+- Login
+- Cadastro
+- Biblioteca
+- Escrita
+- Editor de Texto
+- Salvamento Automático
+- Organização por Gênero
+- Organização por Faixa Etária
