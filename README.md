@@ -24,3 +24,16 @@ Criar uma plataforma moderna, intuitiva e minimalista que integre leitura, organ
 - Salvamento Automático
 - Organização por Gênero
 - Organização por Faixa Etária
+
+## Tecnologias Utilizadas
+
+- React
+- Vite
+- React Router DOM
+- Firebase Authentication
+- CSS
+- JavaScript
+
+## Como o Spec foi Aplicado
+
+Antes da implementação foi criada uma especificação contendo os objetivos, funcionalidades e estrutura do sistema. A partir desse planejamento foram desenvolvidas as telas de Login, Cadastro, Home, Biblioteca e Escrita, utilizando React e Firebase.
